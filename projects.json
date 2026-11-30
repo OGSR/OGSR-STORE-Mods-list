@@ -43,6 +43,15 @@
       "providesLauncherUpdates": false
     },
     {
+      "id": "Wind of Time",
+      "repository": "I-AmDead/WOT_Assets",
+      "releaseTag": "Release",
+      "executablePath": "bin_x64/xrEngine.exe",
+      "isPublic": true,
+      "enabled": true,
+      "providesLauncherUpdates": false
+    },
+    {
       "id": "Survivor OGSR",
       "repository": "flvtlxne/Survivor-OGSR",
       "releaseTag": "Release",
