@@ -1,10 +1,10 @@
 {
   "articles": [
     {
-      "category": "Application update",
-      "title": "New Projects and Updated News",
-      "summary": "The application now has a projects home page, and browsing and styling news is easier.",
-      "content": "• Added a home page with cards for available projects\n• The project catalog refreshes every time the application starts\n• Cards can display images specified in projects.json\n• News without an imageUrl now uses a themed default cover\n• If the specified cover cannot be loaded, the news item still appears with a fallback image"
+      "category": "App Release",
+      "title": "Welcome to OGSR Store",
+      "summary": "An all-in-one launcher for installing, updating, and launching S.T.A.L.K.E.R.-based projects via GitHub.",
+      "content": "• Project catalog with cover art, detailed descriptions, and news feeds\n• Individual installation folder selection and memory for each mod\n• Fast integrity checks and downloading of modified files only\n• Multi-threaded downloading of multiple projects with pause and resume support\n• Direct game launch or launching directly into a specific saved game\n• Built-in add-on manager with protection for user-modified files\n• Support for Russian, English, and Ukrainian languages, 5 color schemes, and Discord Rich Presence"
     }
   ]
 }
