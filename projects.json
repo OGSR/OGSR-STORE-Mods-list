@@ -12,8 +12,7 @@
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
-      "enabled": true,
-      "providesLauncherUpdates": false
+      "enabled": true
     },
     {
       "id": "OGSR GA",
@@ -21,8 +20,7 @@
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
-      "enabled": true,
-      "providesLauncherUpdates": false
+      "enabled": true
     },
     {
       "id": "SFZ",
@@ -30,8 +28,7 @@
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
-      "enabled": true,
-      "providesLauncherUpdates": false
+      "enabled": true
     },
     {
       "id": "NS 4",
@@ -39,8 +36,7 @@
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
-      "enabled": true,
-      "providesLauncherUpdates": false
+      "enabled": true
     },
     {
       "id": "Wind of Time",
@@ -48,8 +44,7 @@
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
-      "enabled": true,
-      "providesLauncherUpdates": false
+      "enabled": true
     },
     {
       "id": "Survivor OGSR",
@@ -57,8 +52,7 @@
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
-      "enabled": true,
-      "providesLauncherUpdates": false
+      "enabled": true
     }
   ]
 }
