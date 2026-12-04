@@ -37,7 +37,7 @@
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "Wind of Time",
@@ -53,7 +53,7 @@
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
-      "enabled": true
+      "enabled": false
     }
   ]
 }
