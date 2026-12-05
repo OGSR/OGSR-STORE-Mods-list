@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "category": "New in the catalog",
+      "title": "OLR OGSR 1.2 joins OGSR Store",
+      "summary": "Download and install OLR OGSR directly through the launcher.",
+      "content": "OLR OGSR 1.2 is now in the mod catalog. Open Available Mods, select OLR OGSR, and click “Download” to install it through the launcher.",
+      "url": "https://github.com/AshHex/OLR_OGSR_Assets/releases"
+    },
+    {
       "category": "App Release",
       "title": "Welcome to OGSR Store",
       "summary": "An all-in-one launcher for installing, updating, and launching S.T.A.L.K.E.R.-based projects via GitHub.",
