@@ -8,15 +8,16 @@
   "projects": [
     {
       "id": "Secret Trails",
+      "addedAt": "2025-12-13T21:15:45Z",
       "repository": "I-AmDead/ST_Assets",
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
-      "enabled": true,
-      "providesLauncherUpdates": false
+      "enabled": true
     },
     {
       "id": "OGSR GA",
+      "addedAt": "2026-10-27T07:11:15Z",
       "repository": "I-AmDead/OGSR_Assets",
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
@@ -25,6 +26,7 @@
     },
     {
       "id": "SFZ",
+      "addedAt": "2026-10-28T01:33:07Z",
       "repository": "I-AmDead/SFZ_Assets",
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
@@ -33,6 +35,7 @@
     },
     {
       "id": "NS 4",
+      "addedAt": "2026-10-26T08:20:37Z",
       "repository": "I-AmDead/NS4_Assets",
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
@@ -41,6 +44,7 @@
     },
     {
       "id": "Wind of Time",
+      "addedAt": "2026-11-30T14:47:07Z",
       "repository": "I-AmDead/WOT_Assets",
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
@@ -49,11 +53,21 @@
     },
     {
       "id": "Survivor OGSR",
+      "addedAt": "2026-11-01T15:17:25Z",
       "repository": "flvtlxne/Survivor-OGSR",
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
       "enabled": false
+    },
+    {
+      "id": "OLR OGSR",
+      "addedAt": "2026-12-05T17:47:01Z",
+      "repository": "AshHex/OLR_OGSR_Assets",
+      "releaseTag": "Release",
+      "executablePath": "bin_x64/xrEngine.exe",
+      "isPublic": true,
+      "enabled": true
     }
   ]
 }
