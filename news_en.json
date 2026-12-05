@@ -4,7 +4,7 @@
       "category": "App Release",
       "title": "Welcome to OGSR Store",
       "summary": "An all-in-one launcher for installing, updating, and launching S.T.A.L.K.E.R.-based projects via GitHub.",
-      "content": "• Project catalog with cover art, detailed descriptions, and news feeds\n• Individual installation folder selection and memory for each mod\n• Fast integrity checks and downloading of modified files only\n• Multi-threaded downloading of multiple projects with pause and resume support\n• Direct game launch or launching directly into a specific saved game\n• Built-in add-on manager with protection for user-modified files\n• Support for Russian, English, and Ukrainian languages, 5 color schemes, and Discord Rich Presence"
+      "content": "• Project catalog with cover art, detailed descriptions, and news feeds\n• Individual installation folder selection and memory for each mod\n• Fast integrity checks and downloading of modified files only\n• Multi-threaded downloading of multiple projects with pause and resume support\n• Direct game launch or launching directly into a specific saved game\n• Built-in add-on manager\n• Support for Russian, English, and Ukrainian languages, 5 color schemes, and Discord Rich Presence"
     }
   ]
 }
