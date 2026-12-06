@@ -68,6 +68,15 @@
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
       "enabled": true
+    },
+    {
+      "id": "NLC Improved",
+      "addedAt": "2026-12-06T16:53:01Z",
+      "repository": "I-AmDead/NLC_Assets",
+      "releaseTag": "Release",
+      "executablePath": "bin_x64/xrEngine.exe",
+      "isPublic": true,
+      "enabled": true
     }
   ]
 }
