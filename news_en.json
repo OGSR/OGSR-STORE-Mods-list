@@ -1,17 +1,28 @@
 {
   "articles": [
     {
-      "category": "New in the catalog",
-      "title": "OLR OGSR 1.2 joins OGSR Store",
-      "summary": "Download and install OLR OGSR directly through the launcher.",
-      "content": "OLR OGSR 1.2 is now in the mod catalog. Open Available Mods, select OLR OGSR, and click “Download” to install it through the launcher.",
-      "url": "https://github.com/AshHex/OLR_OGSR_Assets/releases"
+      "category": "App release",
+      "title": "Welcome to OGSR Store",
+      "summary": "A single launcher for installing, updating, and launching S.T.A.L.K.E.R.-based projects through GitHub.",
+      "content": "• A project catalog with cover images, detailed descriptions, and news feeds\n• Choose a separate installation folder for each mod and have the launcher remember it\n• Fast integrity checks and downloads of only changed files\n• Multithreaded downloads for multiple projects, with pause and resume support\n• Launch games directly or load a specific save\n• A built-in add-on manager\n• Russian, English, and Ukrainian language support, plus 5 color themes and Discord status integration"
     },
     {
-      "category": "App Release",
-      "title": "Welcome to OGSR Store",
-      "summary": "An all-in-one launcher for installing, updating, and launching S.T.A.L.K.E.R.-based projects via GitHub.",
-      "content": "• Project catalog with cover art, detailed descriptions, and news feeds\n• Individual installation folder selection and memory for each mod\n• Fast integrity checks and downloading of modified files only\n• Multi-threaded downloading of multiple projects with pause and resume support\n• Direct game launch or launching directly into a specific saved game\n• Built-in add-on manager\n• Support for Russian, English, and Ukrainian languages, 5 color schemes, and Discord Rich Presence"
+      "category": "New in the catalog",
+      "title": "OLR OGSR 1.2 — now in OGSR Store",
+      "summary": "You can now download and install OLR OGSR directly from the launcher's catalog.",
+      "content": "OLR OGSR 1.2 has been added to OGSR Store. Open “Available mods”, select the mod, and click “Download” — the launcher will download the files and get the game ready to play."
+    },
+    {
+      "category": "New in the catalog",
+      "title": "Radiophobia 3 — now in OGSR Store",
+      "summary": "You can now download and install Radiophobia 3 directly from the launcher's catalog.",
+      "content": "Radiophobia 3 has been added to OGSR Store. Open “Available mods”, select the project, and click “Download” — the launcher will download the files and get the game ready to play."
+    },
+    {
+      "category": "New in the catalog",
+      "title": "NLC Improved — now in OGSR Store",
+      "summary": "You can now download and install NLC Improved directly from the app's catalog.",
+      "content": "NLC Improved has been added to OGSR Store. Open “Available mods”, select the project, and click “Download” — the launcher will download the files and get the game ready to play."
     }
   ]
 }
