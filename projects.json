@@ -86,15 +86,6 @@
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
       "enabled": true
-    },
-    {
-      "id": "Hike",
-      "addedAt": "2026-12-06T00:00:00Z",
-      "repository": "I-AmDead/Hike_Assets",
-      "releaseTag": "Release",
-      "executablePath": "bin_x64/xrEngine.exe",
-      "isPublic": true,
-      "enabled": true
     }
   ]
 }
