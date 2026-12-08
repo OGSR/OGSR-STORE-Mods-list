@@ -86,6 +86,15 @@
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
       "enabled": true
+    },
+    {
+      "id": "Hike",
+      "addedAt": "2026-12-08T15:00:00Z",
+      "repository": "xrSimpAI/HIKE_ASSETS",
+      "releaseTag": "Release",
+      "executablePath": "bin_x64/xrEngine.exe",
+      "isPublic": true,
+      "enabled": true
     }
   ]
 }
