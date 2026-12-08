@@ -89,8 +89,8 @@
     },
     {
       "id": "Hike",
-      "addedAt": "2026-12-06T23:25:00Z",
-      "repository": "I-AmDead/Hike_Assets",
+      "addedAt": "2026-12-08T15:00:00Z",
+      "repository": "xrSimpAI/HIKE_ASSETS",
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
