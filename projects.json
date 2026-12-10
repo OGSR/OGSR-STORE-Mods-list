@@ -53,7 +53,7 @@
     },
     {
       "id": "Survivor OGSR",
-      "addedAt": "2026-11-01T15:17:25Z",
+      "addedAt": "2026-12-07T00:00:00Z",
       "repository": "flvtlxne/Survivor-OGSR",
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
@@ -71,7 +71,7 @@
     },
     {
       "id": "NLC Improved",
-      "addedAt": "2026-12-06T22:20:00Z",
+      "addedAt": "2026-12-06T00:00:00Z",
       "repository": "I-AmDead/NLC_Assets",
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
@@ -80,8 +80,8 @@
     },
     {
       "id": "Radiophobia 3",
-      "addedAt": "2026-12-06T22:20:00Z",
-      "repository": "I-AmDead/RP_Assets",
+      "addedAt": "2026-12-06T00:00:00Z",
+      "repository": "seaz5150/RP_Assets",
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
@@ -93,6 +93,15 @@
       "repository": "xrSimpAI/HIKE_ASSETS",
       "releaseTag": "Release",
       "executablePath": "bin_x64/xrEngine.exe",
+      "isPublic": true,
+      "enabled": true
+    },
+    {
+      "id": "NS OGSR",
+      "addedAt": "2026-12-10T15:00:00Z",
+      "repository": "I-AmDead/NS_OGSR_Assets",
+      "releaseTag": "Release",
+      "executablePath": "bin/xrEngine.exe",
       "isPublic": true,
       "enabled": true
     }
