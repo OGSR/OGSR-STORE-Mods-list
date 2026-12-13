@@ -97,6 +97,15 @@
       "enabled": true
     },
     {
+      "id": "True Path",
+      "addedAt": "2026-12-13T00:00:00Z",
+      "repository": "opiumaniac/TP_ogsr",
+      "releaseTag": "Release",
+      "executablePath": "bin_x64/xrEngine.exe",
+      "isPublic": true,
+      "enabled": true
+    },
+    {
       "id": "NS OGSR",
       "addedAt": "2026-12-10T15:00:00Z",
       "repository": "I-AmDead/NS_OGSR_Assets",
