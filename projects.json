@@ -113,6 +113,27 @@
       "executablePath": "bin/xrEngine.exe",
       "isPublic": true,
       "enabled": true
+    },
+    {
+      "id": "sdk-farkashed-edition",
+      "name": "SDK Farkashed Edition",
+      "category": "SDK",
+      "addedAt": "2026-12-16T17:04:00Z",
+      "repository": "predvestnikapocalipsisa-hue/SDK-Farkashed-Edition",
+      "releaseTag": "release",
+      "isTool": true,
+      "archiveAsset": "x64_Release.7z",
+      "executablePath": "Launcher.exe",
+      "imageUrl": "https://raw.githubusercontent.com/OGSR/OGSR-STORE-Mods-list/pre-release/assets/sdk-farkashed-edition/1.jpg",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/OGSR/OGSR-STORE-Mods-list/pre-release/assets/sdk-farkashed-edition/2.jpg",
+        "https://raw.githubusercontent.com/OGSR/OGSR-STORE-Mods-list/pre-release/assets/sdk-farkashed-edition/3.jpg",
+        "https://raw.githubusercontent.com/OGSR/OGSR-STORE-Mods-list/pre-release/assets/sdk-farkashed-edition/4.jpg",
+        "https://raw.githubusercontent.com/OGSR/OGSR-STORE-Mods-list/pre-release/assets/sdk-farkashed-edition/5.jpg",
+        "https://raw.githubusercontent.com/OGSR/OGSR-STORE-Mods-list/pre-release/assets/sdk-farkashed-edition/6.jpg"
+      ],
+      "isPublic": true,
+      "enabled": true
     }
   ]
 }
