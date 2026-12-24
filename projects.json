@@ -104,6 +104,15 @@
       "executablePath": "bin_x64/xrEngine.exe",
       "isPublic": true,
       "enabled": true
+    },
+    {
+      "id": "THOTF",
+      "addedAt": "2026-12-24T15:12:00Z",
+      "repository": "aqxua/THOTF_Assets",
+      "releaseTag": "Release",
+      "executablePath": "bin_x64/xrEngine.exe",
+      "isPublic": true,
+      "enabled": true
     }
   ]
 }
